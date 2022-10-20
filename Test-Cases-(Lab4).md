@@ -23,8 +23,7 @@
 |Название теста | |
 |Изложение теста| |
 |Этапы теста    | 1. Перейти на сайт [Lenovo](https://www.lenovo.com/us/en/)
-||2.Ищем наушники:[Lenovo Smart Wireless Earbuds](https://www.lenovo.com/us/en/p/smart-devices/smart-home/smart-home-series/Lenovo-Smart-Wireless-Earbuds/ZA9A0014WW)
-||3.Ищем ноутбук:[ThinkPad X1 Carbon Gen 10 Intel](https://www.lenovo.com/us/en/p/laptops/thinkpad/thinkpadx1/ThinkPad-X1-Carbon-Gen-10-(14-inch-Intel)/21CB000EUS)
+||2.Ищем м
 ||4.Нажимаем на корзину
 ||5.Добавляем еще 1 ноутбук в корзине нажимая на "+"
 |Тестовые данные| *  наушники: Lenovo Smart Wireless Earbuds
@@ -57,16 +56,13 @@
 |Название теста | |
 |Изложение теста| |
 |Этапы теста    | 1.Перейти на сайт [Lenovo](https://www.lenovo.com/us/en/)
-||2.
-||3.
-||4.
-||5.
-||6.
-|Тестовые данные| * |
-|| * |
-|| * |
-|Ожидаемый результат | |
-|Фактический результат | |
+||2.Нажимаем на корзину
+||3.У нас в корзине находится: наушники - [Lenovo Smart Wireless Earbuds](https://www.lenovo.com/us/en/p/smart-devices/smart-home/smart-home-series/Lenovo-Smart-Wireless-Earbuds/ZA9A0014WW) и 2 ноутбука - [ThinkPad X1 Carbon Gen 10 Intel](https://www.lenovo.com/us/en/p/laptops/thinkpad/thinkpadx1/ThinkPad-X1-Carbon-Gen-10-(14-inch-Intel)/21CB000EUS)
+||4.Нажимаем на "-" для наушников
+|Тестовые данные| * Lenovo Smart Wireless Earbuds|
+|| * ThinkPad X1 Carbon Gen 10 Intel|
+|Ожидаемый результат | Наушники удалятся из корзины или будет предупреждение об удалении из корзины|
+|Фактический результат | Будет предупреждение об удалении из корзины|
 |Статус | Зачёт|
 
 # Test Case 5
@@ -77,16 +73,16 @@
 |Название теста | |
 |Изложение теста| |
 |Этапы теста    | 1.Перейти на сайт [Lenovo](https://www.lenovo.com/us/en/)
-||2.
-||3.
-||4.
-||5.
-||6.
-|Тестовые данные| * |
-|| * |
-|| * |
-|Ожидаемый результат | |
-|Фактический результат | |
+||2.Ищем ноутбук: [ThinkPad X1 Carbon Gen 10 Intel](https://www.lenovo.com/us/en/p/laptops/thinkpad/thinkpadx1/ThinkPad-X1-Carbon-Gen-10-(14-inch-Intel)/21CB000EUS)
+||3.На чекбокс поставить галочку "Compare"
+||4.Ищем ноутбук: [Yoga 6](https://www.lenovo.com/us/en/p/laptops/yoga/yoga-2-in-1-series/yoga-6-gen-7-(13-inch-amd)/82ud0001us)
+||5.На чекбокс поставить галочку "Compare"
+||6.Внизу, на закрепленной полосе нажимаем на "Compare (2)"
+||7.На странице со сравнением нажать на "Show Differences Only"
+|Тестовые данные| * ThinkPad X1 Carbon Gen 10 Intel|
+|| * Yoga 6|
+|Ожидаемый результат | Появится выделения отличий одного ноутбука от другого|
+|Фактический результат | Появится выделения отличий одного ноутбука от другого|
 |Статус | Зачёт|
 
 # Test Case 6
