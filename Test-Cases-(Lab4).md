@@ -98,17 +98,16 @@
 |-------------- |----------------|
 |Тестовый кейс  |      TC7       |
 |Этапы теста    | 1.Перейти на сайт [Lenovo](https://www.lenovo.com/us/en/) 
-||2.Наводим на "PC & Tablets" и нажимаем на "Laptops"
-||3.Выбираем ноутбук [IdeaPad 3 (15 AMD)](https://www.lenovo.com/ca/en/p/laptops/ideapad/ideapad-300/ideapad-3-gen-7-(15-inch--amd)/len101i0046)
-||4.Пролистаем чуть ниже и выбираем ноутбук цвета "Artic Grey" и нажимаем "Add To Cart"
-||5.Навести на корзину и проверить товар
-|Тестовые данные| * Laptop: IdeaPad 3 (15 AMD)|
-|| * Цвет:  Arctic Grey|
-|Ожидаемый результат | Появляется уведомление на иконке корзины о добавлении товара|
+||2.Наводим на "LenovoPRO Small Business Store"
+||3.Нажимаем на "Community"
+||4.Нажимаем на крестик появившегося окна
+||5.Переходим на новость [The World’s First “Computers”: How pioneering women in STEM have impacted the modern world](https://smbcommunity.lenovo.com/us/learn/resource-library/b/articles/posts/the-world-s-first-computers-how-pioneering-women-in-stem-have-impacted-the-modern-world)
+|Тестовые данные| * -|
+|Ожидаемый результат | Перейти на сайт новости|
 |Фактический результат | Соответствует ожидаемому|
 |Статус | Зачёт|
 
-# Test Case 8-
+# Test Case 8+
 
 |   Действие    |    Описание    |
 |-------------- |----------------|
